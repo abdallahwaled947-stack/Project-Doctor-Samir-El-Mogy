@@ -1,0 +1,14 @@
+C:\Users\Abdallah\source\repos\Project Doctor Samir El-Mogy\Project Doctor Samir El-Mogy\bin\Debug\net8.0\Project Doctor Samir El-Mogy.exe
+C:\Users\Abdallah\source\repos\Project Doctor Samir El-Mogy\Project Doctor Samir El-Mogy\bin\Debug\net8.0\Project Doctor Samir El-Mogy.deps.json
+C:\Users\Abdallah\source\repos\Project Doctor Samir El-Mogy\Project Doctor Samir El-Mogy\bin\Debug\net8.0\Project Doctor Samir El-Mogy.runtimeconfig.json
+C:\Users\Abdallah\source\repos\Project Doctor Samir El-Mogy\Project Doctor Samir El-Mogy\bin\Debug\net8.0\Project Doctor Samir El-Mogy.dll
+C:\Users\Abdallah\source\repos\Project Doctor Samir El-Mogy\Project Doctor Samir El-Mogy\bin\Debug\net8.0\Project Doctor Samir El-Mogy.pdb
+C:\Users\Abdallah\source\repos\Project Doctor Samir El-Mogy\Project Doctor Samir El-Mogy\obj\Debug\net8.0\Project Doctor Samir El-Mogy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Abdallah\source\repos\Project Doctor Samir El-Mogy\Project Doctor Samir El-Mogy\obj\Debug\net8.0\Project Doctor Samir El-Mogy.AssemblyInfoInputs.cache
+C:\Users\Abdallah\source\repos\Project Doctor Samir El-Mogy\Project Doctor Samir El-Mogy\obj\Debug\net8.0\Project Doctor Samir El-Mogy.AssemblyInfo.cs
+C:\Users\Abdallah\source\repos\Project Doctor Samir El-Mogy\Project Doctor Samir El-Mogy\obj\Debug\net8.0\Project Doctor Samir El-Mogy.csproj.CoreCompileInputs.cache
+C:\Users\Abdallah\source\repos\Project Doctor Samir El-Mogy\Project Doctor Samir El-Mogy\obj\Debug\net8.0\Project Doctor Samir El-Mogy.dll
+C:\Users\Abdallah\source\repos\Project Doctor Samir El-Mogy\Project Doctor Samir El-Mogy\obj\Debug\net8.0\refint\Project Doctor Samir El-Mogy.dll
+C:\Users\Abdallah\source\repos\Project Doctor Samir El-Mogy\Project Doctor Samir El-Mogy\obj\Debug\net8.0\Project Doctor Samir El-Mogy.pdb
+C:\Users\Abdallah\source\repos\Project Doctor Samir El-Mogy\Project Doctor Samir El-Mogy\obj\Debug\net8.0\Project Doctor Samir El-Mogy.genruntimeconfig.cache
+C:\Users\Abdallah\source\repos\Project Doctor Samir El-Mogy\Project Doctor Samir El-Mogy\obj\Debug\net8.0\ref\Project Doctor Samir El-Mogy.dll
